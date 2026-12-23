@@ -1,0 +1,39 @@
+# Byte-compiled / caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Empaquetado y distribución
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pruebas, cobertura y linters
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Secretos y configuración local
+.env
+.env.*
+*.log
+*.sqlite3
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
